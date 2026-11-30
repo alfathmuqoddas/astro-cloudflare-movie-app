@@ -34,8 +34,8 @@ const importantCrews = credit?.crew?.filter((crew: any) => crew.job === "Directo
                                         <img loading="lazy" alt={`cast-pics-${slugify(cast.name)}-${cast.id}`} src={cast.profile_path ? imagesUrl + "w185" + cast.profile_path : "https://placehold.co/96x96?text=No+Data"} class="w-full aspect-square object-cover" width="185" height="auto"/>
                                     </figure>
                                     <div class="p-2">
-                                        <h2 class="font-bold group-hover:underline group-active:underline underline-offset-2">{cast.name}</h2>
-                                        <p class="text-sm">{cast.character}</p>
+                                        <h2 class="font-bold text-sm lg:text-base group-hover:underline group-active:underline underline-offset-2">{cast.name}</h2>
+                                        <p class="text-xs lg:text-sm">{cast.character}</p>
                                     </div>
                                 </a>
                             ))
@@ -52,8 +52,8 @@ const importantCrews = credit?.crew?.filter((crew: any) => crew.job === "Directo
                                         <img loading="lazy" alt={`crew-pics-${slugify(cast.name)}-${cast.id}`} src={cast.profile_path ? imagesUrl + "w185" + cast.profile_path : "https://placehold.co/96x96?text=No+Data"} class="w-full aspect-square object-cover" width="185" height="auto" />
                                     </figure>
                                     <div class="p-2">
-                                        <h2 class="font-bold group-hover:underline group-active:underline underline-offset-2">{cast.name}</h2>
-                                        <p class="text-sm">{cast.job}</p>
+                                        <h2 class="font-bold text-sm lg:text-base group-hover:underline group-active:underline underline-offset-2">{cast.name}</h2>
+                                        <p class="text-xs lg:text-sm">{cast.job}</p>
                                     </div>
                                 </div>
                             ))

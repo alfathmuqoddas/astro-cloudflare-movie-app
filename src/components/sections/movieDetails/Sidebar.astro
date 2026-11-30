@@ -3,12 +3,16 @@ import SidebarNPMovies from "./SidebarNPMovies.astro";
 import SidebarNPTv from "./SidebarOATv.astro";
 import SidebarSkeleton from "./SidebarSkeleton.astro";
 ---
-<aside class="hidden bg-white lg:block w-1/4 sticky top-16 bottom-8 border shadow-[3px_3px_0px_rgba(0,0,0,1)]">
-    <h1 class="text-lg font-bold border-b p-2">What to watch</h1>
-    <SidebarNPMovies server:defer>
-        <SidebarSkeleton slot="fallback" />
-    </SidebarNPMovies>
-    <SidebarNPTv server:defer>
-        <SidebarSkeleton slot="fallback" />
-    </SidebarNPTv>
+<aside class=" lg:w-1/4 max-lg:mx-6 lg:sticky lg:top-16 lg:bottom-8">
+    <h1 class="text-lg font-bold pb-2">What to watch</h1>
+    <div class="bg-white border shadow-[3px_3px_0px_rgba(0,0,0,1)]">
+        <div class="flex flex-col md:flex-row lg:flex-col gap-2 divide-y md:divide-x lg:divide-y divide-black">
+            <SidebarNPMovies server:defer>
+                <SidebarSkeleton slot="fallback" />
+            </SidebarNPMovies>
+            <SidebarNPTv server:defer>
+                <SidebarSkeleton slot="fallback" />
+            </SidebarNPTv>
+        </div>
+    </div>
 </aside>

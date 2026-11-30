@@ -4,7 +4,7 @@ import {imagesUrl} from "@/lib/constant";
 const { mediaDetails, slug, mediaType } = Astro.props;
 ---
     <section>
-        <figure class="h-120 relative mb-8 overflow-hidden">
+        <figure class="h-[calc(100vh-12rem)] md:h-120 relative mb-8 overflow-hidden">
             <img 
                 src={mediaDetails.backdrop_path ? imagesUrl + "w1280" + mediaDetails.backdrop_path : "https://placehold.co/1280x720?text=No+Data"}
                 alt={"backdrop-" + slugify(mediaDetails.title || mediaDetails.name)}
