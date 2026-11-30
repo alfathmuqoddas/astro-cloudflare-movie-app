@@ -20,8 +20,8 @@ try {
         <p>{error}</p>
     ) : (
         <section>
-            <h1 class="text-2xl font-black max-md:mx-6">Similar {mediaType === "movie" ? "Movies" : "TV Shows"}</h1>
-            <div class="max-w-6xl overflow-auto flex gap-3 py-2 px-6 md:px-0">
+            <h1 class="text-2xl font-black max-lg:mx-6">Similar {mediaType === "movie" ? "Movies" : "TV Shows"}</h1>
+            <div class="max-w-6xl overflow-auto flex gap-3 py-2 max-lg:px-6">
                 {
                     similar.map((media: any) => (
                         <a href={"/details/" + mediaType + "/" + slugify(media.title || media.name) + "-" + media.id} title={media.title || media.name} class="group shadow-[3px_3px_0px_rgba(0,0,0,1)] bg-white outline">

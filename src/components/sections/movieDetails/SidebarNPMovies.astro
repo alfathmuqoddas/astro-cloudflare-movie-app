@@ -22,12 +22,10 @@ try {
                     <a href={"/details/movie/" + movie.id} class="hover:underline active:underline">{movie.title || movie.name}</a>
                     <span class={`flex items-center gap-1 text-sm
                         ${movie.vote_average < 6 
-                            ? "text-red-400" 
+                            ? "text-red-500" 
                             : movie.vote_average < 7.5 
-                                ? "text-yellow-300" 
-                                : movie.vote_average < 8.5 
-                                    ? " text-green-300" 
-                                    : " text-green-600"
+                                ? "text-yellow-500" 
+                                    : " text-green-700"
                         }
                     `}>
                         <span class="text-base">★</span> 
